@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-12-13T22:23-06:00",
+  "actualizado": "2026-12-15T04:47-06:00",
   "meta": {
-    "estado": "error",
-    "mensaje": "Meta respondió error 4: Application request limit reached",
-    "consultado": "2026-12-12T23:12-06:00",
+    "estado": "ok",
+    "mensaje": null,
+    "consultado": "2026-12-15T04:47-06:00",
     "periodos": {
       "mes": {
         "desde": "2026-12-01",
-        "hasta": "2026-12-11"
+        "hasta": "2026-12-14"
       },
       "7d": {
-        "desde": "2026-12-05",
-        "hasta": "2026-12-11"
+        "desde": "2026-12-08",
+        "hasta": "2026-12-14"
       },
       "30d": {
-        "desde": "2026-11-12",
-        "hasta": "2026-12-11"
+        "desde": "2026-11-15",
+        "hasta": "2026-12-14"
       }
     },
     "moneda": "MXN",
@@ -23,56 +23,35 @@
     "token_vence": null,
     "totales": {
       "mes": {
-        "gasto": 5633.49,
-        "impresiones": 117374,
-        "clics": 8187,
-        "resultados": 6.0
+        "gasto": 6656.85,
+        "impresiones": 121994,
+        "clics": 8313,
+        "resultados": 9.0
       },
       "7d": {
-        "gasto": 4503.4,
-        "impresiones": 104335,
-        "clics": 7709,
-        "resultados": 5.0
+        "gasto": 4614.56,
+        "impresiones": 83308,
+        "clics": 6044,
+        "resultados": 8.0
       }
     },
     "campanas": [
+      {
+        "nombre": "Lofton | Meta | Diagnósticos | Frío MX",
+        "gasto": 3657.05,
+        "impresiones": 15972,
+        "clics": 479,
+        "resultados": 9.0
+      },
       {
         "nombre": "Lofton | Meta | Webinar Jornada 46 h | Tráfico",
         "gasto": 2999.8,
         "impresiones": 106022,
         "clics": 7834,
         "resultados": 0.0
-      },
-      {
-        "nombre": "Lofton | Meta | Diagnósticos | Frío MX",
-        "gasto": 2633.69,
-        "impresiones": 11352,
-        "clics": 353,
-        "resultados": 6.0
       }
     ],
     "diario": [
-      {
-        "fecha": "2026-11-12",
-        "gasto": 242.31,
-        "impresiones": 900,
-        "clics": 24,
-        "resultados": 1.0
-      },
-      {
-        "fecha": "2026-11-13",
-        "gasto": 216.75,
-        "impresiones": 839,
-        "clics": 24,
-        "resultados": 0.0
-      },
-      {
-        "fecha": "2026-11-14",
-        "gasto": 176.93,
-        "impresiones": 591,
-        "clics": 16,
-        "resultados": 0.0
-      },
       {
         "fecha": "2026-11-15",
         "gasto": 415.76,
@@ -243,44 +222,64 @@
       },
       {
         "fecha": "2026-12-11",
-        "gasto": 249.96,
-        "impresiones": 1246,
-        "clics": 34,
+        "gasto": 250.12,
+        "impresiones": 1248,
+        "clics": 35,
         "resultados": 2.0
+      },
+      {
+        "fecha": "2026-12-12",
+        "gasto": 330.46,
+        "impresiones": 1339,
+        "clics": 43,
+        "resultados": 3.0
+      },
+      {
+        "fecha": "2026-12-13",
+        "gasto": 383.25,
+        "impresiones": 1404,
+        "clics": 39,
+        "resultados": 0.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "gasto": 309.49,
+        "impresiones": 1875,
+        "clics": 43,
+        "resultados": 0.0
       }
-    ],
-    "fallo": "2026-12-13T22:23-06:00"
+    ]
   },
   "google": {
     "estado": "ok",
     "mensaje": null,
-    "consultado": "2026-12-13T22:23-06:00",
+    "consultado": "2026-12-15T04:47-06:00",
     "periodos": {
       "mes": {
         "desde": "2026-12-01",
-        "hasta": "2026-12-12"
+        "hasta": "2026-12-14"
       },
       "7d": {
-        "desde": "2026-12-06",
-        "hasta": "2026-12-12"
+        "desde": "2026-12-08",
+        "hasta": "2026-12-14"
       },
       "30d": {
-        "desde": "2026-11-13",
-        "hasta": "2026-12-12"
+        "desde": "2026-11-15",
+        "hasta": "2026-12-14"
       }
     },
     "moneda": "MXN",
     "resultado_etiqueta": "Conversiones",
     "totales": {
       "mes": {
-        "gasto": 5732.77,
-        "impresiones": 4098,
-        "clics": 312,
+        "gasto": 6694.19,
+        "impresiones": 4494,
+        "clics": 351,
         "resultados": 1.0
       },
       "7d": {
-        "gasto": 3319.93,
-        "impresiones": 2410,
+        "gasto": 3481.6,
+        "impresiones": 2289,
         "clics": 189,
         "resultados": 0.0
       }
@@ -289,51 +288,37 @@
       {
         "nombre": "Lofton | Diag Fiscal | Search MX",
         "estado": "ENABLED",
-        "gasto": 1492.62,
-        "impresiones": 1591,
-        "clics": 110,
+        "gasto": 1722.9,
+        "impresiones": 1730,
+        "clics": 124,
         "resultados": 0.0
       },
       {
         "nombre": "Lofton | Diag Corporativo Legal | Search MX",
         "estado": "ENABLED",
-        "gasto": 1471.9,
-        "impresiones": 1007,
-        "clics": 69,
+        "gasto": 1718.43,
+        "impresiones": 1129,
+        "clics": 77,
         "resultados": 0.0
       },
       {
         "nombre": "Lofton | Diag Laboral STPS | Search MX",
         "estado": "ENABLED",
-        "gasto": 1445.97,
-        "impresiones": 1264,
-        "clics": 113,
+        "gasto": 1690.84,
+        "impresiones": 1379,
+        "clics": 129,
         "resultados": 1.0
       },
       {
         "nombre": "Lofton | Diag Nómina | Search MX",
         "estado": "ENABLED",
-        "gasto": 1322.28,
-        "impresiones": 236,
-        "clics": 20,
+        "gasto": 1562.02,
+        "impresiones": 256,
+        "clics": 21,
         "resultados": 0.0
       }
     ],
     "diario": [
-      {
-        "fecha": "2026-11-13",
-        "gasto": 577.98,
-        "impresiones": 279,
-        "clics": 32,
-        "resultados": 0.0
-      },
-      {
-        "fecha": "2026-11-14",
-        "gasto": 175.56,
-        "impresiones": 154,
-        "clics": 8,
-        "resultados": 0.0
-      },
       {
         "fecha": "2026-11-16",
         "gasto": 720.08,
@@ -500,6 +485,13 @@
         "gasto": 123.43,
         "impresiones": 155,
         "clics": 8,
+        "resultados": 0.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "gasto": 961.42,
+        "impresiones": 396,
+        "clics": 39,
         "resultados": 0.0
       }
     ]
