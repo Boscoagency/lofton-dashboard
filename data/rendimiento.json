@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-16T00:32-06:00",
+  "actualizado": "2026-12-16T15:42-06:00",
   "meta": {
     "estado": "ok",
     "mensaje": null,
-    "consultado": "2026-12-16T00:32-06:00",
+    "consultado": "2026-12-16T15:42-06:00",
     "periodos": {
       "mes": {
         "desde": "2026-12-01",
@@ -23,24 +23,24 @@
     "token_vence": null,
     "totales": {
       "mes": {
-        "gasto": 6985.67,
-        "impresiones": 123666,
-        "clics": 8367,
+        "gasto": 6987.03,
+        "impresiones": 123678,
+        "clics": 8368,
         "resultados": 9.0
       },
       "7d": {
-        "gasto": 3391.34,
-        "impresiones": 46221,
-        "clics": 2942,
+        "gasto": 3392.7,
+        "impresiones": 46233,
+        "clics": 2943,
         "resultados": 6.0
       }
     },
     "campanas": [
       {
         "nombre": "Lofton | Meta | Diagnósticos | Frío MX",
-        "gasto": 3985.87,
-        "impresiones": 17644,
-        "clics": 533,
+        "gasto": 3987.23,
+        "impresiones": 17656,
+        "clics": 534,
         "resultados": 9.0
       },
       {
@@ -243,9 +243,9 @@
       },
       {
         "fecha": "2026-12-15",
-        "gasto": 327.52,
-        "impresiones": 1663,
-        "clics": 54,
+        "gasto": 328.88,
+        "impresiones": 1675,
+        "clics": 55,
         "resultados": 0.0
       }
     ]
@@ -253,7 +253,7 @@
   "google": {
     "estado": "ok",
     "mensaje": null,
-    "consultado": "2026-12-16T00:32-06:00",
+    "consultado": "2026-12-16T15:42-06:00",
     "periodos": {
       "mes": {
         "desde": "2026-12-01",
