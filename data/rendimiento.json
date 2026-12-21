@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-12-20T11:44-06:00",
+  "actualizado": "2026-12-21T15:39-06:00",
   "meta": {
     "estado": "ok",
     "mensaje": null,
-    "consultado": "2026-12-20T11:44-06:00",
+    "consultado": "2026-12-21T15:39-06:00",
     "periodos": {
       "mes": {
         "desde": "2026-12-01",
-        "hasta": "2026-12-19"
+        "hasta": "2026-12-20"
       },
       "7d": {
-        "desde": "2026-12-13",
-        "hasta": "2026-12-19"
+        "desde": "2026-12-14",
+        "hasta": "2026-12-20"
       },
       "30d": {
-        "desde": "2026-11-20",
-        "hasta": "2026-12-19"
+        "desde": "2026-11-21",
+        "hasta": "2026-12-20"
       }
     },
     "moneda": "MXN",
@@ -23,24 +23,24 @@
     "token_vence": null,
     "totales": {
       "mes": {
-        "gasto": 8021.04,
-        "impresiones": 128584,
-        "clics": 8507,
+        "gasto": 8421.56,
+        "impresiones": 129818,
+        "clics": 8535,
         "resultados": 10.0
       },
       "7d": {
-        "gasto": 2056.93,
-        "impresiones": 9869,
-        "clics": 276,
+        "gasto": 2074.2,
+        "impresiones": 9699,
+        "clics": 265,
         "resultados": 1.0
       }
     },
     "campanas": [
       {
         "nombre": "Lofton | Meta | Diagnósticos | Frío MX",
-        "gasto": 5021.24,
-        "impresiones": 22562,
-        "clics": 673,
+        "gasto": 5421.76,
+        "impresiones": 23796,
+        "clics": 701,
         "resultados": 10.0
       },
       {
@@ -52,13 +52,6 @@
       }
     ],
     "diario": [
-      {
-        "fecha": "2026-11-20",
-        "gasto": 204.88,
-        "impresiones": 941,
-        "clics": 16,
-        "resultados": 0.0
-      },
       {
         "fecha": "2026-11-21",
         "gasto": 121.39,
@@ -243,9 +236,16 @@
       },
       {
         "fecha": "2026-12-19",
-        "gasto": 170.74,
-        "impresiones": 792,
+        "gasto": 170.81,
+        "impresiones": 794,
         "clics": 23,
+        "resultados": 0.0
+      },
+      {
+        "fecha": "2026-12-20",
+        "gasto": 400.45,
+        "impresiones": 1232,
+        "clics": 28,
         "resultados": 0.0
       }
     ]
@@ -253,19 +253,19 @@
   "google": {
     "estado": "ok",
     "mensaje": null,
-    "consultado": "2026-12-20T11:44-06:00",
+    "consultado": "2026-12-21T15:39-06:00",
     "periodos": {
       "mes": {
         "desde": "2026-12-01",
-        "hasta": "2026-12-19"
+        "hasta": "2026-12-20"
       },
       "7d": {
-        "desde": "2026-12-13",
-        "hasta": "2026-12-19"
+        "desde": "2026-12-14",
+        "hasta": "2026-12-20"
       },
       "30d": {
-        "desde": "2026-11-20",
-        "hasta": "2026-12-19"
+        "desde": "2026-11-21",
+        "hasta": "2026-12-20"
       }
     },
     "moneda": "MXN",
@@ -319,13 +319,6 @@
       }
     ],
     "diario": [
-      {
-        "fecha": "2026-11-20",
-        "gasto": 641.62,
-        "impresiones": 504,
-        "clics": 28,
-        "resultados": 0.0
-      },
       {
         "fecha": "2026-11-21",
         "gasto": 262.56,
