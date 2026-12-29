@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-12-28T17:21-06:00",
+  "actualizado": "2026-12-29T14:46-06:00",
   "meta": {
     "estado": "ok",
     "mensaje": null,
-    "consultado": "2026-12-28T17:21-06:00",
+    "consultado": "2026-12-29T14:46-06:00",
     "periodos": {
       "mes": {
         "desde": "2026-12-01",
-        "hasta": "2026-12-27"
+        "hasta": "2026-12-28"
       },
       "7d": {
-        "desde": "2026-12-21",
-        "hasta": "2026-12-27"
+        "desde": "2026-12-22",
+        "hasta": "2026-12-28"
       },
       "30d": {
-        "desde": "2026-11-28",
-        "hasta": "2026-12-27"
+        "desde": "2026-11-29",
+        "hasta": "2026-12-28"
       }
     },
     "moneda": "MXN",
@@ -23,24 +23,24 @@
     "token_vence": null,
     "totales": {
       "mes": {
-        "gasto": 10506.0,
-        "impresiones": 138931,
-        "clics": 8762,
+        "gasto": 10878.3,
+        "impresiones": 140709,
+        "clics": 8801,
         "resultados": 13.0
       },
       "7d": {
-        "gasto": 2084.0,
-        "impresiones": 9110,
-        "clics": 227,
+        "gasto": 2116.12,
+        "impresiones": 9622,
+        "clics": 238,
         "resultados": 3.0
       }
     },
     "campanas": [
       {
         "nombre": "Lofton | Meta | Diagnósticos | Frío MX",
-        "gasto": 7506.2,
-        "impresiones": 32909,
-        "clics": 928,
+        "gasto": 7878.5,
+        "impresiones": 34687,
+        "clics": 967,
         "resultados": 13.0
       },
       {
@@ -52,13 +52,6 @@
       }
     ],
     "diario": [
-      {
-        "fecha": "2026-11-28",
-        "gasto": 120.94,
-        "impresiones": 771,
-        "clics": 18,
-        "resultados": 0.0
-      },
       {
         "fecha": "2026-11-29",
         "gasto": 396.27,
@@ -243,89 +236,89 @@
       },
       {
         "fecha": "2026-12-27",
-        "gasto": 428.23,
-        "impresiones": 1405,
+        "gasto": 429.42,
+        "impresiones": 1407,
         "clics": 43,
         "resultados": 1.0
+      },
+      {
+        "fecha": "2026-12-28",
+        "gasto": 371.11,
+        "impresiones": 1776,
+        "clics": 39,
+        "resultados": 0.0
       }
     ]
   },
   "google": {
     "estado": "ok",
     "mensaje": null,
-    "consultado": "2026-12-28T17:21-06:00",
+    "consultado": "2026-12-29T14:46-06:00",
     "periodos": {
       "mes": {
         "desde": "2026-12-01",
-        "hasta": "2026-12-27"
+        "hasta": "2026-12-28"
       },
       "7d": {
-        "desde": "2026-12-21",
-        "hasta": "2026-12-27"
+        "desde": "2026-12-22",
+        "hasta": "2026-12-28"
       },
       "30d": {
-        "desde": "2026-11-28",
-        "hasta": "2026-12-27"
+        "desde": "2026-11-29",
+        "hasta": "2026-12-28"
       }
     },
     "moneda": "MXN",
     "resultado_etiqueta": "Conversiones",
     "totales": {
       "mes": {
-        "gasto": 12260.5,
-        "impresiones": 7784,
-        "clics": 604,
+        "gasto": 13222.7,
+        "impresiones": 8168,
+        "clics": 637,
         "resultados": 5.0
       },
       "7d": {
-        "gasto": 2828.44,
-        "impresiones": 1491,
-        "clics": 128,
-        "resultados": 1.0
+        "gasto": 2989.79,
+        "impresiones": 1538,
+        "clics": 127,
+        "resultados": 0.0
       }
     },
     "campanas": [
       {
         "nombre": "Lofton | Diag Corporativo Legal | Search MX",
         "estado": "ENABLED",
-        "gasto": 3199.86,
-        "impresiones": 1931,
-        "clics": 132,
-        "resultados": 0.0
-      },
-      {
-        "nombre": "Lofton | Diag Fiscal | Search MX",
-        "estado": "ENABLED",
-        "gasto": 3135.87,
-        "impresiones": 3125,
-        "clics": 217,
+        "gasto": 3423.54,
+        "impresiones": 2043,
+        "clics": 136,
         "resultados": 0.0
       },
       {
         "nombre": "Lofton | Diag Laboral STPS | Search MX",
         "estado": "ENABLED",
-        "gasto": 3124.46,
-        "impresiones": 2318,
-        "clics": 225,
+        "gasto": 3383.09,
+        "impresiones": 2435,
+        "clics": 240,
         "resultados": 5.0
+      },
+      {
+        "nombre": "Lofton | Diag Fiscal | Search MX",
+        "estado": "ENABLED",
+        "gasto": 3369.38,
+        "impresiones": 3273,
+        "clics": 230,
+        "resultados": 0.0
       },
       {
         "nombre": "Lofton | Diag Nómina | Search MX",
         "estado": "ENABLED",
-        "gasto": 2800.31,
-        "impresiones": 410,
-        "clics": 30,
+        "gasto": 3046.69,
+        "impresiones": 417,
+        "clics": 31,
         "resultados": 0.0
       }
     ],
     "diario": [
-      {
-        "fecha": "2026-11-28",
-        "gasto": 326.69,
-        "impresiones": 214,
-        "clics": 14,
-        "resultados": 0.0
-      },
       {
         "fecha": "2026-11-30",
         "gasto": 820.98,
@@ -492,6 +485,13 @@
         "gasto": 212.2,
         "impresiones": 113,
         "clics": 7,
+        "resultados": 0.0
+      },
+      {
+        "fecha": "2026-12-28",
+        "gasto": 962.2,
+        "impresiones": 384,
+        "clics": 33,
         "resultados": 0.0
       }
     ]
